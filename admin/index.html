@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html>
 <head>
   <!--
@@ -16,6 +16,8 @@
   -->
   <base href="/UniMarket/admin/">
 
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https://res.cloudinary.com; connect-src 'self' https://backend-unimarket-production.up.railway.app https://www.gstatic.com https://fonts.gstatic.com https://res.cloudinary.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="UniMarket: el mercado de emprendedores de la Universidad del Magdalena.">
@@ -32,7 +34,7 @@
   <title>UniMarket</title>
   <link rel="manifest" href="manifest.json">
 
-  <!-- Google Maps en la versión web: quita el comentario y pega tu API key web.
+  <!-- Google Maps en la versiÃ³n web: quita el comentario y pega tu API key web.
   <script src="https://maps.googleapis.com/maps/api/js?key=TU_API_KEY_WEB"></script>
   -->
 </head>
